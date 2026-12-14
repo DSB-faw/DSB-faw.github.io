@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Deepak Singh Bhadoriya — Product &amp; Growth Analytics</title>
-<meta name="description" content="Product &amp; growth analytics leader — 7 years across Cars24 and Zomato. 27% CAC reduction, XGBoost lead-scoring, +15% booking conversion. Open to freelance &amp; consulting projects.">
-<meta property="og:title" content="Deepak Singh Bhadoriya — Product & Growth Analytics">
-<meta property="og:description" content="The story behind a 27% CAC reduction, an XGBoost lead-scoring model, and a rebuilt attribution engine. Open to freelance & consulting projects.">
+<title>Deepak Singh Bhadoriya — Forward Deployed AI Engineer</title>
+<meta name="description" content="Forward deployed AI engineer with 7 years in analytics and operations at Cars24 and Zomato. Builds LLM workflows where code makes the decisions and tests prove them. Open to FDE roles and AI deployment projects.">
+<meta property="og:title" content="Deepak Singh Bhadoriya — Forward Deployed AI Engineer">
+<meta property="og:description" content="Project Sankalp: a LangGraph claims desk, scheme validator and expiry watch for a pharma trade channel — plus 7 years of analytics behind it. Open to FDE roles and AI deployment projects.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0e14'/%3E%3Ctext x='32' y='40' font-family='Arial' font-size='21' font-weight='700' fill='%232dd4bf' text-anchor='middle'%3EDSB%3C/text%3E%3C/svg%3E">
 <style>
@@ -93,6 +93,7 @@
   h1.hero-name .accent{background:linear-gradient(90deg,var(--teal),#7ee8db); -webkit-background-clip:text; background-clip:text; color:transparent;}
   .hero-role{font-family:var(--mono); font-size:clamp(16px,2.2vw,20px); color:var(--ink-dim); margin-bottom:28px;}
   .hero-role b{color:var(--ink); font-weight:600;}
+  @media (max-width:560px){ .hero-role .role-sub{display:block;} .hero-role .sep{display:none;} }
   .hero-desc{max-width:600px; color:var(--ink-dim); font-size:17px; margin-bottom:40px;}
   .hero-cta{display:flex; gap:14px; flex-wrap:wrap; margin-bottom:56px;}
   .hero-avail{display:inline-flex; align-items:center; gap:9px; font-family:var(--mono); font-size:12.5px; color:var(--teal); border:1px solid var(--teal); background:var(--teal-dim); padding:6px 14px; border-radius:20px; margin-bottom:22px; letter-spacing:.3px;}
@@ -167,6 +168,12 @@
   .work-media img{width:100%; height:100%; object-fit:cover; object-position:top; display:block;}
   .work-media.portrait{aspect-ratio:3/4; background:linear-gradient(160deg,#151d2c,#0d1219); display:flex; align-items:center; justify-content:center; padding:26px;}
   .work-media.portrait img{width:auto; height:100%; max-width:100%; object-fit:contain; border-radius:14px; box-shadow:0 14px 40px rgba(0,0,0,.5);}
+  .work-media.diagram{background:var(--bg2); display:flex; align-items:center; justify-content:center; padding:12px; aspect-ratio:auto; align-self:stretch;}
+  @media (max-width:800px){ .work-media.diagram{aspect-ratio:640/350; align-self:auto;} }
+  .work-media.diagram svg{width:100%; height:100%; display:block;}
+  .work-featured + .work-featured{margin-top:20px;}
+  #sankalp{scroll-margin-top:90px;}
+  .work-note{font-size:12.5px !important; color:var(--ink-faint) !important; margin-bottom:14px !important;}
   .work-body{padding:32px 34px; display:flex; flex-direction:column; justify-content:center;}
   .work-badge{display:inline-flex; align-items:center; gap:6px; font-family:var(--mono); font-size:10.5px; letter-spacing:1px; text-transform:uppercase; color:var(--teal); background:var(--teal-dim); border:1px solid var(--teal); padding:4px 10px; border-radius:20px; margin-bottom:14px; width:fit-content;}
   .work-badge::before{content:''; width:6px; height:6px; border-radius:50%; background:var(--teal); box-shadow:0 0 6px var(--teal);}
@@ -196,6 +203,10 @@
   .skill-card h4{font-family:var(--mono); font-size:12.5px; color:var(--teal); text-transform:uppercase; letter-spacing:1.2px; margin-bottom:16px;}
   .skill-tags{display:flex; flex-wrap:wrap; gap:8px;}
   .skill-tags span{font-size:12.5px; padding:6px 11px; border-radius:20px; background:var(--surface2); color:var(--ink-dim); border:1px solid var(--border);}
+  .skill-card.featured{border-color:var(--teal-dim);}
+  .skill-card.featured .skill-tags span{color:var(--ink); border-color:#24494a;}
+  .skill-card.learning{border-style:dashed; background:transparent;}
+  .skill-card.learning h4{color:var(--amber);}
 
   /* ---------- EDUCATION ---------- */
   .edu-row{display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px;}
@@ -280,7 +291,7 @@
       <a href="#story" data-nav>Story</a>
       <a href="#impact" data-nav>Impact</a>
       <a href="#work" data-nav>Work</a>
-      <a href="#skills" data-nav>Toolkit</a>
+      <a href="#skills" data-nav>Skills</a>
       <a href="#education" data-nav>Education</a>
       <a href="#contact" data-nav>Contact</a>
     </nav>
@@ -296,7 +307,7 @@
   <a href="#story">Story</a>
   <a href="#impact">Impact</a>
   <a href="#work">Work</a>
-  <a href="#skills">Toolkit</a>
+  <a href="#skills">Skills</a>
   <a href="#education">Education</a>
   <a href="#contact">Contact</a>
 </div>
@@ -306,7 +317,7 @@
   <a href="#story" data-label="Story"></a>
   <a href="#impact" data-label="Impact"></a>
   <a href="#work" data-label="Work"></a>
-  <a href="#skills" data-label="Toolkit"></a>
+  <a href="#skills" data-label="Skills"></a>
   <a href="#education" data-label="Education"></a>
   <a href="#contact" data-label="Contact"></a>
 </nav>
@@ -317,12 +328,12 @@
   <div class="wrap hero-grid">
     <div>
       <h1 class="hero-name">Deepak Singh<br><span class="accent">Bhadoriya</span></h1>
-      <div class="hero-role"><b>AI Native</b>, Data-Driven Growth Builder</div>
-      <div class="hero-avail"><span class="avail-dot"></span>Open to freelance &amp; consulting projects</div>
-      <p class="hero-desc">I find the leak in the funnel, build the model that proves it, and ship the fix — 7 years across growth, experimentation and analytics: 4.5 at Cars24 turning lead-scoring and attribution into growth, 2.5 grounded on the frontline at Zomato.</p>
+      <div class="hero-role"><b>Forward Deployed AI Engineer</b><span class="role-sub"><span class="sep"> · </span>7 yrs in data &amp; operations</span></div>
+      <div class="hero-avail"><span class="avail-dot"></span>Open to FDE roles &amp; AI projects</div>
+      <p class="hero-desc">I sit inside the operation, find the decision that keeps going wrong, and ship the AI workflow that gets it right — code makes the calls, the LLM does the reading and writing, and tests prove both. Built on 7 years of analytics, growth and frontline ops at Cars24 and Zomato.</p>
       <div class="hero-cta">
-        <a class="btn primary" href="#contact">Let's talk about your project →</a>
-        <a class="btn" href="#story">Read the story ↓</a>
+        <a class="btn primary" href="#contact">Let's talk →</a>
+        <a class="btn" href="#sankalp">See Project Sankalp ↓</a>
       </div>
     </div>
   </div>
@@ -345,7 +356,7 @@
   <div class="wrap">
     <div class="eyebrow reveal">The Story</div>
     <h2 class="title reveal">Every dataset has a backstory.</h2>
-    <p class="lede reveal">Mine starts on a support queue, not a dashboard. Two chapters — Zomato, Cars24 — each one answering the same question a little more rigorously: <i>why did the user actually leave?</i></p>
+    <p class="lede reveal">Mine starts on a support queue, not a dashboard. Three chapters — Zomato, Cars24, and now forward deployed AI — each one a step closer to the decision itself: first handling it by hand, then modelling it, now shipping the system that makes it.</p>
 
     <div class="chapter reveal">
       <div class="chapter-rail"><div class="chapter-num">01</div><div class="chapter-line"></div></div>
@@ -368,9 +379,9 @@
     </div>
 
     <div class="chapter reveal">
-      <div class="chapter-rail"><div class="chapter-num">02</div></div>
+      <div class="chapter-rail"><div class="chapter-num">02</div><div class="chapter-line"></div></div>
       <div class="chapter-body">
-        <div class="chapter-meta">Oct 2021 – Present <span class="chapter-role">· Data Analytics Manager</span><span class="chapter-org"> · Cars24 Australia, Gurgaon</span></div>
+        <div class="chapter-meta">Oct 2021 – Oct 2026 <span class="chapter-role">· Data Analytics Manager</span><span class="chapter-org"> · Cars24 Australia, Gurgaon</span></div>
         <div class="chapter-title">Where the model meets the market</div>
         <p class="chapter-text">At Cars24, the same question got a much bigger canvas: a marketplace with real acquisition spend on the line. As <b>Data Analytics Manager</b>, Deepak rebuilt how leads get scored, attributed, and acted on — end to end.</p>
         <ul class="chapter-bullets">
@@ -384,6 +395,26 @@
         <div class="chip-row">
           <span class="chip">XGBoost</span><span class="chip">A/B Testing</span><span class="chip">Attribution Modelling</span>
           <span class="chip">Python</span><span class="chip">Snowflake</span><span class="chip">Looker</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="chapter reveal">
+      <div class="chapter-rail"><div class="chapter-num">03</div></div>
+      <div class="chapter-body">
+        <div class="chapter-meta">Oct 2026 – Present <span class="chapter-role">· Forward Deployed AI Engineering</span><span class="chapter-org"> · FDE Academy cohort, Gurgaon</span></div>
+        <div class="chapter-title">Where the AI meets the operation</div>
+        <p class="chapter-text">In October 2026 Deepak left Cars24 to work full-time on <b>forward deployed AI engineering</b>: sitting inside a client's operation, finding the decision that keeps going wrong, and shipping an AI system that gets it right with the evidence attached. He's building through the <b>FDE Academy</b> live cohort, one case at a time.</p>
+        <ul class="chapter-bullets">
+          <li>Built <b>Project Sankalp</b> for a pharma trade-channel case: a scheme validator, a FEFO pick-first list, an expiry watch and a claims desk, where every decision cites the policy clause it rests on.</li>
+          <li>Designed the claims desk as a <b>LangGraph</b> graph: the LLM reads stockist emails and drafts replies, code makes every decision, and text that tries to steer the AI is escalated, in English, Hinglish or Hindi.</li>
+          <li>Backed it with <b>238 automated tests</b> checked against planted bugs, a backtest on data known at the time, and reconciliation to the published QBR.</li>
+          <li>Built a <b>LangChain returns-triage pipeline</b> with Pydantic-validated extraction, rule checks in code and an LLM router that sends safety and unclear cases to a human.</li>
+          <li>Built a <b>WhatsApp ordering chatbot on n8n</b> with an OpenAI chat model and Postgres-backed memory and tools.</li>
+        </ul>
+        <div class="chip-row">
+          <span class="chip">LangGraph</span><span class="chip">LangChain</span><span class="chip">Pydantic</span>
+          <span class="chip">Streamlit</span><span class="chip">pytest</span><span class="chip">n8n</span>
         </div>
       </div>
     </div>
@@ -426,14 +457,79 @@
   <div class="wrap">
     <div class="eyebrow reveal">Selected Work</div>
     <h2 class="title reveal">Things I've shipped.</h2>
-    <p class="lede reveal">Side projects where I take an idea all the way to something real and working — same rigor as the day job, just for fun.</p>
+    <p class="lede reveal">Case projects and side builds, each taken all the way to something real and working — same rigor as the day job.</p>
+
+    <div class="work-featured reveal" id="sankalp">
+      <div class="work-media diagram">
+        <svg viewBox="0 0 640 350" role="img" aria-labelledby="sankalpDiagTitle" xmlns="http://www.w3.org/2000/svg">
+          <title id="sankalpDiagTitle">Claims desk flow: the LLM reads the stockist email and drafts the reply; code cleans the input, checks claims, looks up status, asks for details or routes the query, and checks the reply before a person approves it.</title>
+          <defs>
+            <marker id="ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#4a5b75"/></marker>
+          </defs>
+          <g font-family="'SF Mono','JetBrains Mono',ui-monospace,Menlo,Consolas,monospace" text-anchor="middle">
+            <text x="24" y="26" text-anchor="start" font-size="11" fill="#5c6b83" letter-spacing="1">CLAIMS DESK · LANGGRAPH</text>
+            <circle cx="358" cy="22" r="5" fill="#f5a524"/><text x="368" y="26" text-anchor="start" font-size="11" fill="#94a3b8">LLM reads &amp; writes</text>
+            <circle cx="518" cy="22" r="5" fill="#2dd4bf"/><text x="528" y="26" text-anchor="start" font-size="11" fill="#94a3b8">code decides</text>
+
+            <g stroke="#4a5b75" stroke-width="1.4" fill="none">
+              <path d="M178 65 H243" marker-end="url(#ah)"/>
+              <path d="M395 65 H438" stroke-dasharray="4 4" marker-end="url(#ah)"/>
+              <path d="M320 82 V106" marker-end="url(#ah)"/>
+              <path d="M320 142 V158 M101 158 H539"/>
+              <path d="M101 158 V174" marker-end="url(#ah)"/><path d="M247 158 V174" marker-end="url(#ah)"/><path d="M393 158 V174" marker-end="url(#ah)"/><path d="M539 158 V174" marker-end="url(#ah)"/>
+              <path d="M101 210 V226 M247 210 V226 M393 210 V226 M539 210 V226 M101 226 H539 M320 226 V242" marker-end="url(#ah)"/>
+              <path d="M320 278 V294" marker-end="url(#ah)"/>
+            </g>
+
+            <text x="100" y="69" font-size="12" fill="#94a3b8">stockist email</text>
+
+            <rect x="245" y="48" width="150" height="34" rx="8" fill="#111826" stroke="#f5a524"/>
+            <text x="320" y="69.5" font-size="12.5" fill="#e7ecf3">read_email</text>
+
+            <rect x="440" y="48" width="176" height="34" rx="8" fill="#111826" stroke="#2dd4bf" stroke-dasharray="4 3"/>
+            <text x="528" y="69.5" font-size="11.5" fill="#e7ecf3">injection check</text>
+
+            <rect x="245" y="108" width="150" height="34" rx="8" fill="#111826" stroke="#2dd4bf"/>
+            <text x="320" y="129.5" font-size="12.5" fill="#e7ecf3">clean_up</text>
+
+            <rect x="36" y="176" width="130" height="34" rx="8" fill="#111826" stroke="#2dd4bf"/>
+            <text x="101" y="197.5" font-size="12" fill="#e7ecf3">check_claims</text>
+            <rect x="182" y="176" width="130" height="34" rx="8" fill="#111826" stroke="#2dd4bf"/>
+            <text x="247" y="197.5" font-size="12" fill="#e7ecf3">look_up_status</text>
+            <rect x="328" y="176" width="130" height="34" rx="8" fill="#111826" stroke="#2dd4bf"/>
+            <text x="393" y="197.5" font-size="12" fill="#e7ecf3">ask_details</text>
+            <rect x="474" y="176" width="130" height="34" rx="8" fill="#111826" stroke="#2dd4bf"/>
+            <text x="539" y="197.5" font-size="12" fill="#e7ecf3">route_query</text>
+
+            <rect x="245" y="244" width="150" height="34" rx="8" fill="#111826" stroke="#f5a524"/>
+            <text x="320" y="265.5" font-size="12.5" fill="#e7ecf3">draft_reply</text>
+
+            <rect x="200" y="296" width="240" height="34" rx="8" fill="#111826" stroke="#2dd4bf"/>
+            <text x="320" y="317.5" font-size="11.5" fill="#e7ecf3">reply check → human approves</text>
+          </g>
+        </svg>
+      </div>
+      <div class="work-body">
+        <div class="work-badge">Latest · FDE case</div>
+        <h3>Project Sankalp — AI Ops Toolkit for a Pharma Trade Channel</h3>
+        <p>Built for a pharma trade-channel case (6 CFAs, 156 stockists, 36 SKUs) where expiry claims had climbed from 1.2% to 3.3% of sales. Four tools: a scheme validator that tests a draft trade scheme before it's approved, a FEFO pick-first list, an expiry watch that proposes stock moves, and a LangGraph claims desk where the LLM reads stockist emails and drafts replies while code makes every decision. Every verdict cites the policy clause it rests on.</p>
+        <p class="work-note">238 automated tests checked against planted bugs, plus a backtest. The case and data are fictional FDE Academy teaching material.</p>
+        <div class="chip-row" style="margin-top:0; margin-bottom:18px;">
+          <span class="chip">Python</span><span class="chip">LangGraph</span><span class="chip">LangChain</span><span class="chip">Streamlit</span><span class="chip">pandas</span><span class="chip">pytest</span>
+        </div>
+        <div class="work-links">
+          <a class="btn primary" href="https://fde5-mini.streamlit.app/" target="_blank" rel="noopener">View Live ↗</a>
+          <a class="btn" href="https://github.com/DSB-faw/fde_mini1_pfizer" target="_blank" rel="noopener">View Code ↗</a>
+        </div>
+      </div>
+    </div>
 
     <div class="work-featured reveal">
       <div class="work-media">
         <img src="assets/project-fifa.jpg" alt="Screenshot of the FIFA World Cup executive dashboard — KPI cards and matches/goals-per-edition chart" loading="lazy">
       </div>
       <div class="work-body">
-        <div class="work-badge">Latest</div>
+        <div class="work-badge">Analytics</div>
         <h3>FIFA World Cup Analytics Dashboard</h3>
         <p>An executive dashboard built from 1,069 FIFA World Cup matches (1930–2026). Found and fixed a real data quality bug in the source file — goal totals were silently zeroed out for 15 editions — then shipped KPI cards, trend charts, and a full champions timeline from the corrected data.</p>
         <div class="chip-row">
@@ -466,13 +562,13 @@
 
     <div class="work-list reveal">
       <div class="work-row">
-        <div class="work-row-status">Coming Soon</div>
-        <div class="work-row-title">Next Problem to Solve</div>
-        <div class="work-row-desc">Another dataset, another problem worth digging into — in progress.</div>
+        <div class="work-row-status">In Progress</div>
+        <div class="work-row-title">Returns-Triage Pipeline (LangChain)</div>
+        <div class="work-row-desc">Reads a kids'-fashion return request, extracts the facts into a validated schema, checks the policy windows in code, and routes it: decline, defect, or a human. Evaluation set in progress.</div>
       </div>
       <a class="work-row link-row" href="#contact">
         <div class="work-row-status">Open To Ideas</div>
-        <div class="work-row-title">Got a problem? Let's solve it analytically.</div>
+        <div class="work-row-title">Got a workflow AI could fix? Let's scope it.</div>
         <div class="work-row-desc">Tell me what you're working through →</div>
       </a>
     </div>
@@ -482,10 +578,22 @@
 <!-- ================= SKILLS ================= -->
 <section id="skills">
   <div class="wrap">
-    <div class="eyebrow reveal">The Toolkit</div>
+    <div class="eyebrow reveal">Skills</div>
     <h2 class="title reveal">What's actually under the hood.</h2>
-    <p class="lede reveal">Not a keyword list — the tools that show up in every chapter above.</p>
+    <p class="lede reveal">Not a keyword list — the tools that show up in the chapters and projects above.</p>
     <div class="skill-grid reveal">
+      <div class="skill-card featured">
+        <h4>AI Engineering</h4>
+        <div class="skill-tags"><span>LLM APIs (OpenAI, OpenRouter)</span><span>LangGraph</span><span>LangChain</span><span>Structured Output (Pydantic)</span><span>Prompt Engineering</span><span>Prompt-Injection Guardrails</span><span>Human-in-the-Loop Routing</span><span>LLM Retries, Timeouts &amp; Cost Tracking</span></div>
+      </div>
+      <div class="skill-card featured">
+        <h4>Building &amp; Shipping</h4>
+        <div class="skill-tags"><span>Python</span><span>pandas</span><span>Streamlit</span><span>pytest</span><span>Backtesting</span><span>n8n</span><span>Postgres</span><span>Streamlit Community Cloud</span><span>GitHub Pages</span></div>
+      </div>
+      <div class="skill-card featured">
+        <h4>Client &amp; Product Work</h4>
+        <div class="skill-tags"><span>Policy &amp; SOP to Code Rules</span><span>Decision Audit Trails</span><span>Reconciling to Source Reports</span><span>Stakeholder Management</span><span>KPI Definition</span><span>UAT</span><span>Experimentation Design</span><span>Product Strategy</span><span>Growth Strategy</span><span>Roadmap Inputs</span></div>
+      </div>
       <div class="skill-card">
         <h4>Experimentation &amp; Growth</h4>
         <div class="skill-tags"><span>A/B Testing</span><span>Multivariate Testing</span><span>Hypothesis Testing</span><span>Funnel &amp; Cohort Analysis</span><span>Segmentation</span><span>Attribution Modelling</span><span>CAC Optimisation</span><span>Lifecycle Analysis</span></div>
@@ -499,16 +607,16 @@
         <div class="skill-tags"><span>Tableau</span><span>Power BI</span><span>Looker</span><span>Google Data Studio</span></div>
       </div>
       <div class="skill-card">
-        <h4>ML / AI</h4>
-        <div class="skill-tags"><span>XGBoost</span><span>MediaPipe Pose</span><span>Computer Vision</span><span>Vertex GenAI</span><span>Prompt Engineering</span><span>Claude</span><span>ChatGPT</span><span>Perplexity</span></div>
+        <h4>ML &amp; AI Tools</h4>
+        <div class="skill-tags"><span>XGBoost</span><span>MediaPipe Pose</span><span>Computer Vision</span><span>Vertex GenAI</span><span>Claude</span><span>ChatGPT</span><span>Perplexity</span></div>
       </div>
       <div class="skill-card">
         <h4>Data Engineering</h4>
         <div class="skill-tags"><span>ETL Pipelines</span><span>Data Warehousing</span><span>Snowflake Schema</span><span>Automated Reporting</span><span>Git</span><span>GitHub</span><span>CI/CD</span></div>
       </div>
-      <div class="skill-card">
-        <h4>Product &amp; Business</h4>
-        <div class="skill-tags"><span>KPI Definition</span><span>Stakeholder Management</span><span>Experimentation Design</span><span>Growth Strategy</span><span>Product Strategy</span><span>UAT</span><span>Roadmap Inputs</span></div>
+      <div class="skill-card learning">
+        <h4>Learning Now</h4>
+        <div class="skill-tags"><span>RAG</span><span>Vector Databases</span><span>FastAPI</span><span>Cloud Deployment</span><span>LLM Evals</span></div>
       </div>
     </div>
   </div>
@@ -520,6 +628,14 @@
     <div class="eyebrow reveal">Credentials</div>
     <h2 class="title reveal">Education</h2>
     <div class="edu-row reveal">
+      <div class="edu-card">
+        <div class="yr">2026 – Present</div>
+        <h4>Forward Deployed Engineering</h4>
+        <p>FDE Academy — Live Cohort</p>
+        <div class="chip-row" style="margin-top:14px;">
+          <span class="chip">LLM Workflows</span><span class="chip">Client Case Projects</span><span class="chip">Deployment</span>
+        </div>
+      </div>
       <div class="edu-card">
         <div class="yr">2022</div>
         <h4>Data-Driven Product Management</h4>
@@ -542,8 +658,8 @@
 <section id="contact">
   <div class="wrap">
     <div class="eyebrow reveal" style="justify-content:center;">Get In Touch</div>
-    <h2 class="title reveal">Let's talk growth.</h2>
-    <p class="lede reveal">Open to freelance &amp; consulting projects in growth analytics — tell me about what you're working on, or just talk shop about funnels, attribution, and the models behind them.</p>
+    <h2 class="title reveal">Let's put AI to work.</h2>
+    <p class="lede reveal">Open to Forward Deployed Engineer and AI solutions roles, and to freelance AI deployment projects. Tell me about the workflow you want fixed, or just talk shop about agents, guardrails and the data behind them.</p>
 
     <form id="contactForm" class="contact-form reveal">
       <input type="hidden" name="access_key" value="13042e8b-d71d-4306-8ec3-5db40f153509">
@@ -571,6 +687,8 @@
         <div class="field">
           <label for="cf-project-type">Project type</label>
           <select id="cf-project-type" name="project_type">
+            <option value="Hiring: FDE / AI Engineering Role">Hiring: FDE / AI Engineering Role</option>
+            <option value="AI Workflow / Agent Build">AI Workflow / Agent Build</option>
             <option value="Dashboard / Analytics Build">Dashboard / Analytics Build</option>
             <option value="Growth & Experimentation Audit">Growth &amp; Experimentation Audit</option>
             <option value="Ad-hoc Analysis">Ad-hoc Analysis</option>
