@@ -290,7 +290,7 @@
     <nav class="links">
       <a href="#story" data-nav>Story</a>
       <a href="#impact" data-nav>Impact</a>
-      <a href="#work" data-nav>Work</a>
+      <a href="#projects" data-nav>Side Projects</a>
       <a href="#skills" data-nav>Skills</a>
       <a href="#education" data-nav>Education</a>
       <a href="#contact" data-nav>Contact</a>
@@ -306,7 +306,7 @@
   <button id="menuClose" aria-label="Close menu">✕</button>
   <a href="#story">Story</a>
   <a href="#impact">Impact</a>
-  <a href="#work">Work</a>
+  <a href="#projects">Side Projects</a>
   <a href="#skills">Skills</a>
   <a href="#education">Education</a>
   <a href="#contact">Contact</a>
@@ -316,7 +316,7 @@
   <a href="#hero" data-label="Intro"></a>
   <a href="#story" data-label="Story"></a>
   <a href="#impact" data-label="Impact"></a>
-  <a href="#work" data-label="Work"></a>
+  <a href="#projects" data-label="Side Projects"></a>
   <a href="#skills" data-label="Skills"></a>
   <a href="#education" data-label="Education"></a>
   <a href="#contact" data-label="Contact"></a>
@@ -333,7 +333,7 @@
       <p class="hero-desc">I sit inside the operation, find the decision that keeps going wrong, and ship the AI workflow that gets it right — code makes the calls, the LLM does the reading and writing, and tests prove both. Built on 7 years of analytics, growth and frontline ops at Cars24 and Zomato.</p>
       <div class="hero-cta">
         <a class="btn primary" href="#contact">Let's talk →</a>
-        <a class="btn" href="#sankalp">See Project Sankalp ↓</a>
+        <a class="btn" href="#projects">See Side Projects ↓</a>
       </div>
     </div>
   </div>
@@ -452,10 +452,10 @@
   </div>
 </section>
 
-<!-- ================= WORK ================= -->
-<section id="work">
+<!-- ================= SIDE PROJECTS ================= -->
+<section id="projects">
   <div class="wrap">
-    <div class="eyebrow reveal">Selected Work</div>
+    <div class="eyebrow reveal">Side Projects</div>
     <h2 class="title reveal">Things I've shipped.</h2>
     <p class="lede reveal">Case projects and side builds, each taken all the way to something real and working — same rigor as the day job.</p>
 
@@ -757,7 +757,7 @@ document.addEventListener('scroll', updateProgress, {passive:true});
 updateProgress();
 
 // ---------- nav active state + dotnav ----------
-const sections = ['hero','story','impact','work','skills','education','contact'].map(id => document.getElementById(id));
+const sections = ['hero','story','impact','projects','skills','education','contact'].map(id => document.getElementById(id));
 const navLinks = document.querySelectorAll('nav.links a[data-nav]');
 const dotLinks = document.querySelectorAll('#dotnav a');
 const io = new IntersectionObserver((entries) => {
