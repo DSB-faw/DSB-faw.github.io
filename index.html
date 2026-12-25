@@ -172,7 +172,7 @@
   @media (max-width:800px){ .work-media.diagram{aspect-ratio:640/350; align-self:auto;} }
   .work-media.diagram svg{width:100%; height:100%; display:block;}
   .work-featured + .work-featured{margin-top:20px;}
-  #sankalp{scroll-margin-top:90px;}
+  #sankalp, #lanesure{scroll-margin-top:90px;}
   .work-note{font-size:12.5px !important; color:var(--ink-faint) !important; margin-bottom:14px !important;}
   .work-body{padding:32px 34px; display:flex; flex-direction:column; justify-content:center;}
   .work-badge{display:inline-flex; align-items:center; gap:6px; font-family:var(--mono); font-size:10.5px; letter-spacing:1px; text-transform:uppercase; color:var(--teal); background:var(--teal-dim); border:1px solid var(--teal); padding:4px 10px; border-radius:20px; margin-bottom:14px; width:fit-content;}
@@ -409,12 +409,13 @@
           <li>Built <b>Project Sankalp</b> for a pharma trade-channel case: a scheme validator, a FEFO pick-first list, an expiry watch and a claims desk, where every decision cites the policy clause it rests on.</li>
           <li>Designed the claims desk as a <b>LangGraph</b> graph: the LLM reads stockist emails and drafts replies, code makes every decision, and text that tries to steer the AI is escalated, in English, Hinglish or Hindi.</li>
           <li>Backed it with <b>238 automated tests</b> checked against planted bugs, a backtest on data known at the time, and reconciliation to the published QBR.</li>
+          <li>Built <b>LaneSure</b> with a team of five at <b>RAGnarök</b>, FDE Academy's 12-hour hackathon: a motor-insurance claims desk that passed 110 of 110 test scenarios, with every amount worked out in code and every answer citing its clause.</li>
           <li>Built a <b>LangChain returns-triage pipeline</b> with Pydantic-validated extraction, rule checks in code and an LLM router that sends safety and unclear cases to a human.</li>
           <li>Built a <b>WhatsApp ordering chatbot on n8n</b> with an OpenAI chat model and Postgres-backed memory and tools.</li>
         </ul>
         <div class="chip-row">
           <span class="chip">LangGraph</span><span class="chip">LangChain</span><span class="chip">Pydantic</span>
-          <span class="chip">Streamlit</span><span class="chip">pytest</span><span class="chip">n8n</span>
+          <span class="chip">RAG</span><span class="chip">FastAPI</span><span class="chip">Streamlit</span><span class="chip">pytest</span><span class="chip">n8n</span>
         </div>
       </div>
     </div>
@@ -520,6 +521,82 @@
         <div class="work-links">
           <a class="btn primary" href="https://fde5-mini.streamlit.app/" target="_blank" rel="noopener">View Live ↗</a>
           <a class="btn" href="https://github.com/DSB-faw/fde_mini1_pfizer" target="_blank" rel="noopener">View Code ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="work-featured reveal" id="lanesure">
+      <div class="work-media diagram">
+        <svg viewBox="0 0 640 350" role="img" aria-labelledby="lanesureDiagTitle" xmlns="http://www.w3.org/2000/svg">
+          <title id="lanesureDiagTitle">LaneSure flow: code parses the question, guards it, finds and loads the claim and classifies it; one of 14 handlers answers, where payable, approver and status are worked out in code and document questions are written by the LLM from cited clauses; a refusal skips straight to finish, which masks the answer by role.</title>
+          <defs>
+            <marker id="ahL" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#4a5b75"/></marker>
+          </defs>
+          <g font-family="'SF Mono','JetBrains Mono',ui-monospace,Menlo,Consolas,monospace" text-anchor="middle">
+            <text x="24" y="26" text-anchor="start" font-size="11" fill="#5c6b83" letter-spacing="1">LANESURE · LANGGRAPH</text>
+            <circle cx="358" cy="22" r="5" fill="#f5a524"/><text x="368" y="26" text-anchor="start" font-size="11" fill="#94a3b8">LLM reads &amp; writes</text>
+            <circle cx="518" cy="22" r="5" fill="#2dd4bf"/><text x="528" y="26" text-anchor="start" font-size="11" fill="#94a3b8">code decides</text>
+
+            <g stroke="#4a5b75" stroke-width="1.4" fill="none">
+              <path d="M112 65 H138" marker-end="url(#ahL)"/>
+              <path d="M260 65 H288" marker-end="url(#ahL)"/>
+              <path d="M420 65 H448" stroke-dasharray="4 4" marker-end="url(#ahL)"/>
+              <path d="M355 82 V95 H111 V106" marker-end="url(#ahL)"/>
+              <path d="M186 125 H243" marker-end="url(#ahL)"/>
+              <path d="M395 125 H452" marker-end="url(#ahL)"/>
+              <path d="M529 142 V158 M101 158 H539"/>
+              <path d="M101 158 V174" marker-end="url(#ahL)"/><path d="M247 158 V174" marker-end="url(#ahL)"/><path d="M393 158 V174" marker-end="url(#ahL)"/><path d="M539 158 V174" marker-end="url(#ahL)"/>
+              <path d="M101 210 V226 M247 210 V226 M393 210 V226 M539 210 V226 M101 226 H539 M320 226 V242" marker-end="url(#ahL)"/>
+              <path d="M616 65 H628 V261 H397" stroke-dasharray="4 4" marker-end="url(#ahL)"/>
+              <path d="M320 278 V294" marker-end="url(#ahL)"/>
+            </g>
+
+            <text x="78" y="69" font-size="12" fill="#94a3b8">question</text>
+
+            <rect x="140" y="48" width="120" height="34" rx="8" fill="#111826" stroke="#2dd4bf"/>
+            <text x="200" y="69.5" font-size="12.5" fill="#e7ecf3">parse</text>
+
+            <rect x="290" y="48" width="130" height="34" rx="8" fill="#111826" stroke="#2dd4bf"/>
+            <text x="355" y="69.5" font-size="12.5" fill="#e7ecf3">guard</text>
+
+            <rect x="450" y="48" width="166" height="34" rx="8" fill="#111826" stroke="#2dd4bf" stroke-dasharray="4 3"/>
+            <text x="533" y="69.5" font-size="11.5" fill="#e7ecf3">refusal → finish</text>
+
+            <rect x="36" y="108" width="150" height="34" rx="8" fill="#111826" stroke="#2dd4bf"/>
+            <text x="111" y="129.5" font-size="12.5" fill="#e7ecf3">pick_claim</text>
+            <rect x="245" y="108" width="150" height="34" rx="8" fill="#111826" stroke="#2dd4bf"/>
+            <text x="320" y="129.5" font-size="12.5" fill="#e7ecf3">load_claim</text>
+            <rect x="454" y="108" width="150" height="34" rx="8" fill="#111826" stroke="#2dd4bf"/>
+            <text x="529" y="129.5" font-size="12.5" fill="#e7ecf3">classify</text>
+
+            <rect x="36" y="176" width="130" height="34" rx="8" fill="#111826" stroke="#2dd4bf"/>
+            <text x="101" y="197.5" font-size="12" fill="#e7ecf3">payable</text>
+            <rect x="182" y="176" width="130" height="34" rx="8" fill="#111826" stroke="#2dd4bf"/>
+            <text x="247" y="197.5" font-size="12" fill="#e7ecf3">approver</text>
+            <rect x="328" y="176" width="130" height="34" rx="8" fill="#111826" stroke="#2dd4bf"/>
+            <text x="393" y="197.5" font-size="12" fill="#e7ecf3">status</text>
+            <rect x="474" y="176" width="130" height="34" rx="8" fill="#111826" stroke="#f5a524"/>
+            <text x="539" y="197.5" font-size="12" fill="#e7ecf3">doc · policy</text>
+
+            <rect x="245" y="244" width="150" height="34" rx="8" fill="#111826" stroke="#2dd4bf"/>
+            <text x="320" y="265.5" font-size="12.5" fill="#e7ecf3">finish</text>
+
+            <rect x="170" y="296" width="300" height="34" rx="8" fill="#111826" stroke="#2dd4bf"/>
+            <text x="320" y="317.5" font-size="11.5" fill="#e7ecf3">masked by role → answer + clause</text>
+          </g>
+        </svg>
+      </div>
+      <div class="work-body">
+        <div class="work-badge">Hackathon · Team of 5</div>
+        <h3>LaneSure — AI Claims Desk for a Motor Insurer</h3>
+        <p>Built overnight with a team of five at RAGnarök, FDE Academy's 12-hour hackathon in Goa. The data room held 107 documents (five versions of the same policy wording, drafts, withdrawn circulars, scanned pages, a handwritten field note, a call recording and instructions planted to trick the AI) plus 1,150 claims. LaneSure answers customers, claims executives and managers: code works out every payable amount and approval, hybrid search (BM25, vectors and a reranker) finds the clause in force, and every answer cites it. Approvals and legal advice are refused before any model runs, and personal data is masked before any prompt.</p>
+        <p class="work-note">110 of 110 test scenarios on the live app, 815 of 815 payable amounts reproduced in code, 266 ms median answer. Deepak's part: cross-checking the documents against the claims data (the checks became in-app warnings), retrieval and safety fixes, and live testing. The insurer and data are fictional hackathon material.</p>
+        <div class="chip-row" style="margin-top:0; margin-bottom:18px;">
+          <span class="chip">Python</span><span class="chip">LangGraph</span><span class="chip">FastAPI</span><span class="chip">RAG</span><span class="chip">BM25 + vectors</span><span class="chip">Cloud Run</span>
+        </div>
+        <div class="work-links">
+          <a class="btn primary" href="https://lanesure-claims-684618363247.asia-south1.run.app/" target="_blank" rel="noopener">View Live ↗</a>
+          <a class="btn" href="https://github.com/DSB-faw/fde-academy-hackathon-ragnarok" target="_blank" rel="noopener">View Code ↗</a>
         </div>
       </div>
     </div>
